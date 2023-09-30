@@ -30,7 +30,7 @@ The next steps are detailed below:
 
 Rishi: collect data from city of Boston, clean data and prepare pipeline for teammates & Answer Q:  How is the case volume changing by submission channel SOURCE?
 
-Ari: Answer Q: What is the total volume of requests per year or how many 311 requests is the city receiving per year?,  What % of service requests are closed (CLOSED_DT or CASE_STATUS) vs. no data (CASE_STATUS = null) vs. unresolved (CASE_STATUS = open)?
+Arianit: Answer Q: What is the total volume of requests per year or how many 311 requests is the city receiving per year?,  What % of service requests are closed (CLOSED_DT or CASE_STATUS) vs. no data (CASE_STATUS = null) vs. unresolved (CASE_STATUS = open)?
 
 Ivanna: Answer Q:  Average goal resolution time by QUEUE, Average goal resolution time by QUEUE and neighborhood
 
