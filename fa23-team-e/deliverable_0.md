@@ -50,7 +50,7 @@ Finding a way to organize the data given for future analysis before implementati
 ### Have I run into any issues? Do I need help?
 No issues so far.
 
-Yunqi Ni
+## Yunqi Ni
 ### What have I worked on?
 This week, I am reading through the document in our google drive and found a way to process the data.
 ### What will I be working on next?
@@ -58,7 +58,7 @@ Discuss with Teammate and start cleaning the data
 ### Have I run into any issues? Do I need help?
 Since I haven’t started contributing to our project, so now I haven’t run into any issues. 
 
-Douglas Moy
+## Douglas Moy
 ### What have I worked on?
 I worked on reading through the documentation for our project to have a better understanding of the project as well as accessing all the resources for our project. I have also briefly looked at the dataset.
 ### What will I be working on next?
