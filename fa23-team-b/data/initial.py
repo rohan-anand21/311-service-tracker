@@ -1,8 +1,8 @@
 import requests
 import numpy as np
 import pandas as pd
-import requests
 
+# List of years and resource ids for the API call
 years1 = []
 years_resource_ids = {
     2011: '94b499d9-712a-4d2a-b790-7ceec5c9c4b1',
@@ -20,15 +20,18 @@ years_resource_ids = {
     2023: 'e6013a93-1321-4f2a-bf91-8d8a02f1e62f',
 }
 
+# Function to make the API call
 def API_call(years_resource_ids):
     dataframes = []
     
+    # Loop through the years and make the API call
     for year, resource_id in years_resource_ids.items():
         URL = f"https://data.boston.gov/api/3/action/datastore_search?resource_id={resource_id}"
         offset = 0
         limit = 100
         year_dataframes = []
         
+        # Goes through the pages in the data with offset and limit
         while True:
             params = {
                 'offset': offset,
@@ -56,12 +59,14 @@ def API_call(years_resource_ids):
     
     return dataframes
 
-    
+
     
 dataframes = API_call(years_resource_ids)
 
+# Create the CSV files
 for i, df in enumerate(dataframes):
     year = 2011 + i
     df.to_csv(f'{year}.csv', index=False)
 
 print("CSV files created successfully.")
+
