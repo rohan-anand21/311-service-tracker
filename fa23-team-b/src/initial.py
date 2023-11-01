@@ -66,7 +66,7 @@ dataframes = API_call(years_resource_ids)
 # Create the CSV files
 for i, df in enumerate(dataframes):
     year = 2011 + i
-    df.to_csv(f'{year}.csv', index=False)
+    df.to_csv(f'../data/{year}.csv', index=False)
 
 print("CSV files created successfully.")
 
