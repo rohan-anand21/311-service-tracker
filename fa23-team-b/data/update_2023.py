@@ -39,4 +39,4 @@ if year_dataframes:
 print(f"Data for 2023 fetched successfully.")
 
 # Create the CSV file
-year_df.to_csv('../data/2023.csv', index=False)
+year_df.to_csv('./2023.csv', index=False)
