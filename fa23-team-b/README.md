@@ -57,3 +57,7 @@ You can now move onto the extension questions and run similar to the base questi
 1. Ext_correlations.ipynb : Correlation using heat maps based on neighborhood and SVI metrics
 2. Extension.ipynb : Using the SVI dataset to find correlations between neighborhoods and other components.
 3. Geo_Analysis : Analysis of cases based on location and heat maps of cases and time to close based on type of case with interactive maps. 
+
+## End
+
+Now you can freely go through all the notebooks and look at all the analysis portions for each question and correspond it to the Final Report that is on the main directory of "fa23-team-b".
