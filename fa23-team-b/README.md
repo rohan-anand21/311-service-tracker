@@ -34,13 +34,13 @@ Now that you have everything you need, you can now go ahead and view the base qu
 
 The following is where each base question is answered in the folder and what files are associated:
 
-1. Average_daily_contacts.ipynb : What is the average # of daily contacts by year?
-2. Base_question.ipynb : Which service requests are most common for the city overall AND by  NEIGHBORHOOD and how is this changing year over year by SUBJECT (department), REASON,QUEUE?
-3. Cases_per_year.ipynb : What is the total volume of requests per year, or how many 311 requests is the city receiving per year?
-4. Percent_services.ipynb : What % of service requests are closed (CLOSED_DT or CASE_STATUS) vs. no data (CASE_STATUS = null) vs. unresolved (CASE_STATUS = open)?
-5. Request_types.ipynb : Volume of top 5 request types (TYPE)  
-6. Resol_time.ipynb : Average goal resolution time by QUEUE and also Average goal resolution time by QUEUE and neighborhood
-7. Submission_source.ipynb : How is the case volume changing by submission channel SOURCE?
+1. **Average_daily_contacts.ipynb** : What is the average # of daily contacts by year?
+2. **Base_question.ipynb** : Which service requests are most common for the city overall AND by  NEIGHBORHOOD and how is this changing year over year by SUBJECT (department), REASON,QUEUE?
+3. **Cases_per_year.ipynb** : What is the total volume of requests per year, or how many 311 requests is the city receiving per year?
+4. **Percent_services.ipynb** : What % of service requests are closed (CLOSED_DT or CASE_STATUS) vs. no data (CASE_STATUS = null) vs. unresolved (CASE_STATUS = open)?
+5. **Request_types.ipynb** : Volume of top 5 request types (TYPE)  
+6. **Resol_time.ipynb** : Average goal resolution time by QUEUE and also Average goal resolution time by QUEUE and neighborhood
+7. **Submission_source.ipynb** : How is the case volume changing by submission channel SOURCE?
 
 ## Pre-Extension: 
 
@@ -56,9 +56,9 @@ Once that is finished ensure that the SVI metric is there.
 
 You can now move onto the extension questions and run similar to the base questions:
 
-1. Ext_correlations.ipynb : Correlation using heat maps based on neighborhood and SVI metrics
-2. Extension.ipynb : Using the SVI dataset to find correlations between neighborhoods and other components.
-3. Geo_Analysis : Analysis of cases based on location and heat maps of cases and time to close based on type of case with interactive maps. 
+1. **Ext_correlations.ipynb** : Correlation using heat maps based on neighborhood and SVI metrics
+2. **Extension.ipynb** : Using the SVI dataset to find correlations between neighborhoods and other components.
+3. **Geo_Analysis** : Analysis of cases based on location and heat maps of cases and time to close based on type of case with interactive maps. 
 
 ## End
 
