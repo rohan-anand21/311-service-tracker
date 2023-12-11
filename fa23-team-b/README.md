@@ -21,11 +21,12 @@ To start this project, you must approach these steps to have every preliminary d
 2. Change directory to the fa23-team-b directory.
 3. Then switch to the git branch for team b which is 
 		``` git checkout team-b ```.
-4. Next change directory to the data folder and run the “initial.py” file. This will take 2-3 hours so let it run for a while. If you do not feel like waiting you can go to this link [311 Datasets](https://data.boston.gov/dataset/311-service-requests)!. This is where the downloadable csv files are for the 311 dataset. Ensure that the file names for the csv are their respective years so for example if you were to download the 2011 csv from the website instead of waiting for the script, you then rename the csv to ‘2011.csv’. 
+4. Next change directory to the data folder and run the “initial.py” file. This will take 2-3 hours so let it run for a while. If you do not feel like waiting you can go to this link [311 Datasets](https://data.boston.gov/dataset/311-service-requests). This is where the downloadable csv files are for the 311 dataset. Ensure that the file names for the csv are their respective years so for example if you were to download the 2011 csv from the website instead of waiting for the script, you then rename the csv to ‘2011.csv’. 
 5. Once the script is finished or you downloaded the respective csv files, then run the “total_data_script.py”. This should run for a short period of time and create the “data_total.csv” file. <br>
+   
 If you need to update the 2023 dataset, you can run the “update_data.py” script. This will take a while to fetch the new data and then rerun the “total_data_script.py” script to update the “data_total2.csv” file.
-6. Now change directory to the “fa23-team-b” directory
-7. Now you have every single file you need in order to proceed to the analysis 
+1. Now change directory to the “fa23-team-b” directory
+2. Now you have every single file you need in order to proceed to the analysis 
 
 ## Base Questions:
 
