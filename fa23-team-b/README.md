@@ -25,8 +25,8 @@ To start this project, you must approach these steps to have every preliminary d
 5. Once the script is finished or you downloaded the respective csv files, then run the “total_data_script.py”. This should run for a short period of time and create the “data_total.csv” file. <br>
    
 If you need to update the 2023 dataset, you can run the “update_data.py” script. This will take a while to fetch the new data and then rerun the “total_data_script.py” script to update the “data_total2.csv” file.
-1. Now change directory to the “fa23-team-b” directory
-2. Now you have every single file you need in order to proceed to the analysis 
+6. Now change directory to the “fa23-team-b” directory
+7. Now you have every single file you need in order to proceed to the analysis 
 
 ## Base Questions:
 
