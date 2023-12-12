@@ -62,3 +62,6 @@ Now you can freely go through all the notebooks and look at all the analysis por
 
 ## Error Helps
 If you are experiencing error with the reading of the csv files, ensure that you are on the current working directory of fa23-team-b folder and when you need to run a particular notebook, ensure that you are on the current working directory of the notebook you are trying to run.
+
+## Authors:
+1. Arianit Balidemaj, Rishi Shah, Mark Maci, Ivanna Morales, and Richard Beuhling
