@@ -44,7 +44,7 @@ The following is where each base question is answered in the folder and what fil
 
 ## Pre-Extension: 
 
-In order to run the extension parts, you must have the SVI dataset and in order to get the SVI dataset you must click the link [SVI Dataset](https://data.boston.gov/dataset/climate-ready-boston-social-vulnerability). Once you have the SVI dataset, you must put it in the “data” folder.
+In order to run the extension parts, you must have the SVI dataset and in order to get the SVI dataset you must click the link [SVI Dataset](https://data.boston.gov/dataset/climate-ready-boston-social-vulnerability). The file is a csv file located below in the website for download. Once you have the SVI dataset, you must put it in the “data” folder and rename it to “svi.csv”.
 
 Once that is finished ensure that the SVI metric is there.
 
