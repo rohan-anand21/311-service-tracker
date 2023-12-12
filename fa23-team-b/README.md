@@ -59,3 +59,6 @@ You can now move onto the extension questions and run similar to the base questi
 ## End
 
 Now you can freely go through all the notebooks and look at all the analysis portions for each question and correspond it to the Final Report that is on the main directory of "fa23-team-b".
+
+## Error Helps
+If you are experiencing error with the reading of the csv files, ensure that you are on the current working directory of fa23-team-b folder and when you need to run a particular notebook, ensure that you are on the current working directory of the notebook you are trying to run.
