@@ -44,11 +44,7 @@ The following is where each base question is answered in the folder and what fil
 
 ## Pre-Extension: 
 
-In order to run the extension parts, you must have the SVI dataset and in order to get the SVI dataset you must run the script in the data folder. 
-
-```
-./download_svi.sh
-```
+In order to run the extension parts, you must have the SVI dataset and in order to get the SVI dataset you must click the link [SVI Dataset](https://data.boston.gov/dataset/climate-ready-boston-social-vulnerability). Once you have the SVI dataset, you must put it in the “data” folder.
 
 Once that is finished ensure that the SVI metric is there.
 
@@ -56,7 +52,7 @@ Once that is finished ensure that the SVI metric is there.
 
 You can now move onto the extension questions and run similar to the base questions:
 
-1. **Ext_correlations.ipynb** : Correlation using heat maps based on neighborhood and SVI metrics
+1. **Ext_corr_heatmap_.ipynb** : Correlation using heat maps based on neighborhood and SVI metrics
 2. **Extension.ipynb** : Using the SVI dataset to find correlations between neighborhoods and other components.
 3. **Geo_Analysis.ipynb** : Analysis of cases based on location and heat maps of cases and time to close based on type of case with interactive maps. 
 
