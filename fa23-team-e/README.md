@@ -18,8 +18,9 @@ The City of Boston's 311 Service is a critical non-emergency communication chann
 ## Documentation
 
 ### How to Access the Data
-- **Base Project Data:** Downloadable from Boston’s 311 website.
-- **Extension Project Data:** Links provided on page 10 of our project report detail the necessary data to be downloaded.
+- **Base Project Data:** Downloadable from [Boston’s 311 website](https://data.boston.gov/dataset/311-service-requests).
+- **Extension Project Data:** The [Climate Ready Boston Social vulnerability Index Data](https://data.boston.gov/dataset/climate-ready-boston-social-vulnerability) and  [US Census Geographical Boundary Info](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html) can be downloaded from their respective websites.
+- **About the data:** To read about what the data represents and how we used it, refer to our Delvierable 5 Report in the deliverables folder in this repository.
 
 ### Getting Started
 1. **Clone the Repository:** Clone our GitHub repository to your local machine.
